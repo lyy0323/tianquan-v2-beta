@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+logs/
+results/
+drafts/
+batch_*.log
+guanshu_output.log
+*.output
+.DS_Store
+.env
